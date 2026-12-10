@@ -584,7 +584,7 @@
     &__pie-nota {
         margin-top: espaciados.$espacio-xs;
         font-size: fuentes.$tamano-mini;
-        color: rgba(colores.$color-secundario, 0.6);
+        color: rgba(colores.$color-secundario, 0.8);
     }
 
     &__pie-columnas {
@@ -607,6 +607,6 @@
 
     &__pie-legal {
         grid-column: 1 / -1;
-        color: rgba(colores.$color-secundario, 0.6);
+        color: rgba(colores.$color-secundario, 0.8);
     }
 }

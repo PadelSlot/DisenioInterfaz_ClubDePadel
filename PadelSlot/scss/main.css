@@ -1617,7 +1617,7 @@ ul, ol {
 .inicio-publico__pie-nota {
   margin-top: 0.5rem;
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.8);
 }
 .inicio-publico__pie-columnas {
   display: grid;
@@ -1638,7 +1638,7 @@ ul, ol {
 }
 .inicio-publico__pie-legal {
   grid-column: 1/-1;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .clases {
