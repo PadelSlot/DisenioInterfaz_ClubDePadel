@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Solo las páginas públicas que queremos que aparezcan en los buscadores.
+     De momento usa localhost. Al desplegar, cambia la URL por la real. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://localhost:5500/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:5500/reservaNoSocio.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+</urlset>

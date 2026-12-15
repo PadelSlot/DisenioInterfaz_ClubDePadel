@@ -1,0 +1,23 @@
+# robots.txt de PadelSlot
+# Va en la raíz del sitio publicado (la misma carpeta que index.html).
+# De momento usa localhost (Live Server con raíz en PadelSlot/). Al desplegar, cambia la URL.
+
+User-agent: *
+
+# Acceso de socios (formularios de inicio de sesión)
+Disallow: /landingPage.html
+Disallow: /inicioSesionSocio.html
+
+# Área privada del socio
+Disallow: /inicioSocio.html
+Disallow: /clases.html
+Disallow: /cuotas.html
+Disallow: /servicios.html
+
+# Panel de administración: las 11 páginas terminan en «Admin.html»
+Disallow: /*Admin.html$
+
+# CSS, iconos, imágenes y vídeo NO se bloquean:
+# el buscador los necesita para ver la página como un usuario.
+
+Sitemap: http://localhost:5500/sitemap.xml
