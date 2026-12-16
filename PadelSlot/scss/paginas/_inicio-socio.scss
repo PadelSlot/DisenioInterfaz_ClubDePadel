@@ -162,11 +162,9 @@
     }
 
     &__dias {
-        display: flex;
-        gap: espaciados.$espacio-xs;
-        padding: espaciados.$espacio-s;
-        list-style: none;
-
+    display: flex;
+    flex-wrap: wrap;
+    gap: espaciados.$espacio-xs;
         @include mixins.desde(tablet) {
             flex-direction: column;
         }
