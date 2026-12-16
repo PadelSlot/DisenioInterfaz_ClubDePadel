@@ -38,3 +38,26 @@
         margin-top: espaciados.$espacio-xs;
     }
 }
+
+// Enlace para saltar al contenido (WCAG 2.4.1). Oculto hasta que recibe el foco.
+.saltar-enlace {
+    position: absolute;
+    top: -100%;
+    left: espaciados.$espacio-s;
+    z-index: 1000; // por encima de la cabecera fija (z-index 100)
+    padding: espaciados.$espacio-s espaciados.$espacio-m;
+    background-color: colores.$color-primario;
+    color: colores.$color-secundario;
+    font-weight: fuentes.$peso-negrita;
+    text-decoration: none;
+    border-radius: espaciados.$radio-s;
+
+    &:focus {
+        top: espaciados.$espacio-s;
+    }
+}
+
+// El <main> recibe el foco al usar el enlace, pero no es un control: sin contorno.
+#contenido:focus {
+    outline: none;
+}

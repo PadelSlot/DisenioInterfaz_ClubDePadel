@@ -4681,4 +4681,24 @@ ul, ol {
 }
 .transcripcion__texto {
   margin-top: 0.5rem;
+}
+
+.saltar-enlace {
+  position: absolute;
+  top: -100%;
+  left: 0.75rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background-color: #255945;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+.saltar-enlace:focus {
+  top: 0.75rem;
+}
+
+#contenido:focus {
+  outline: none;
 }/*# sourceMappingURL=main.css.map */
