@@ -124,7 +124,7 @@
         align-items: center;
         gap: espaciados.$espacio-xs;
         padding: espaciados.$espacio-xs espaciados.$espacio-s;
-        border: 1px solid rgba(colores.$color-titulo, 0.12);
+        border: 1px solid rgba(colores.$color-titulo, 0.5); // 3,71:1 (WCAG 1.4.11)
         border-radius: espaciados.$radio-s;
         background-color: comun.$fondo-suave;
         color: colores.$color-texto;
@@ -139,6 +139,12 @@
         min-width: 0;
         background-color: transparent;
         font-size: fuentes.$tamano-pequeno;
+
+        // Contraste 5,36:1 sobre el fondo del buscador (WCAG 1.4.3)
+        &::placeholder {
+            color: colores.$color-texto;
+            opacity: 1;
+        }
     }
 
     &__atajo {
@@ -266,8 +272,12 @@
             box-shadow: none;
         }
 
+        // En móvil las etiquetas pueden partirse en dos líneas (WCAG 1.4.10);
+        // desde tablet hay sitio y van en una sola
         .etiqueta {
-            white-space: nowrap;
+            @include mixins.desde(tablet) {
+                white-space: nowrap;
+            }
         }
     }
 
@@ -368,11 +378,16 @@
 
     &__evento {
         display: flex;
+        flex-wrap: wrap; // en móvil, lo que no cabe baja a otra línea (WCAG 1.4.10)
         align-items: center;
         gap: espaciados.$espacio-m;
         padding: espaciados.$espacio-s;
         border-radius: espaciados.$radio-s;
         background-color: comun.$fondo-suave;
+
+        @include mixins.desde(tablet) {
+            flex-wrap: nowrap;
+        }
 
         &--actual {
             background-color: rgba(colores.$color-primario, 0.1);
@@ -628,7 +643,7 @@
         gap: espaciados.$espacio-xs;
         flex: 1 1 14rem;
         padding: espaciados.$espacio-xs espaciados.$espacio-s;
-        border: 1px solid rgba(colores.$color-titulo, 0.15);
+        border: 1px solid rgba(colores.$color-titulo, 0.5); // 3,95:1 (WCAG 1.4.11)
         border-radius: espaciados.$radio-s;
         background-color: colores.$color-secundario;
 
