@@ -160,7 +160,7 @@ ul, ol {
 }
 .formulario__campo {
   padding: 0.75rem;
-  border: 1px solid rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.5);
   border-radius: 0.5rem;
   background-color: #ffffff;
   color: #000000;
@@ -671,7 +671,7 @@ ul, ol {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 0.75rem;
-  border: 1px solid rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.5);
   border-radius: 999px;
   background-color: #ffffff;
   font-size: 0.875rem;
@@ -2514,9 +2514,8 @@ ul, ol {
 }
 .inicio-socio__dias {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
-  padding: 0.75rem;
-  list-style: none;
 }
 @media (min-width: 48rem) {
   .inicio-socio__dias {
@@ -2860,7 +2859,7 @@ ul, ol {
 .cuadrante-admin__turno--bloqueo {
   background-image: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.06) 0 6px, transparent 6px 12px);
   background-color: rgba(0, 0, 0, 0.05);
-  color: #6b6565;
+  color: #000000;
 }
 .cuadrante-admin__turno-tipo {
   font-size: 0.75rem;
@@ -3283,7 +3282,7 @@ ul, ol {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 0.75rem;
-  border: 1px solid rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.5);
   border-radius: 0.5rem;
   background-color: rgb(246.28, 248.36, 247.56);
   color: #6b6565;
@@ -3298,6 +3297,14 @@ ul, ol {
   min-width: 0;
   background-color: transparent;
   font-size: 0.875rem;
+}
+.panel-admin__buscador-campo::-moz-placeholder {
+  color: #6b6565;
+  opacity: 1;
+}
+.panel-admin__buscador-campo::placeholder {
+  color: #6b6565;
+  opacity: 1;
 }
 .panel-admin__atajo {
   font-family: "Inter", sans-serif;
@@ -3405,8 +3412,10 @@ ul, ol {
   transform: none;
   box-shadow: none;
 }
-.panel-admin__bloque .etiqueta {
-  white-space: nowrap;
+@media (min-width: 48rem) {
+  .panel-admin__bloque .etiqueta {
+    white-space: nowrap;
+  }
 }
 .panel-admin__enlace {
   display: inline-flex;
@@ -3489,11 +3498,17 @@ ul, ol {
 }
 .panel-admin__evento {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
   padding: 0.75rem;
   border-radius: 0.5rem;
   background-color: rgb(246.28, 248.36, 247.56);
+}
+@media (min-width: 48rem) {
+  .panel-admin__evento {
+    flex-wrap: nowrap;
+  }
 }
 .panel-admin__evento--actual {
   background-color: rgba(37, 89, 69, 0.1);
@@ -3703,7 +3718,7 @@ ul, ol {
   gap: 0.5rem;
   flex: 1 1 14rem;
   padding: 0.5rem 0.75rem;
-  border: 1px solid rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.5);
   border-radius: 0.5rem;
   background-color: #ffffff;
 }
