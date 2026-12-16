@@ -393,7 +393,7 @@ $borde: rgba(colores.$color-titulo, 0.08);
         align-items: center;
         gap: espaciados.$espacio-xs;
         padding: espaciados.$espacio-xs espaciados.$espacio-s;
-        border: 1px solid rgba(colores.$color-titulo, 0.15);
+        border: 1px solid rgba(colores.$color-titulo, 0.5);
         border-radius: espaciados.$radio-pastilla;
         background-color: colores.$color-secundario;
         font-size: fuentes.$tamano-pequeno;
