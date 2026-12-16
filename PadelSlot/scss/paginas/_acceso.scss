@@ -14,12 +14,11 @@
     min-height: 100vh;
 
     &__principal {
-        @include mixins.contenedor;
-        flex: 1;
-        display: grid;
-        gap: espaciados.$espacio-l;
-        align-items: start;
-        padding-block: espaciados.$espacio-xl;
+    @include mixins.contenedor;
+    flex: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: espaciados.$espacio-l;
 
         @include mixins.desde(escritorio) {
             grid-template-columns: 1fr 1fr;
@@ -55,13 +54,10 @@
 
     // Selector Socio / Staff
     &__perfiles {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: espaciados.$espacio-xs;
-        padding: 0.25rem;
-        border: none;
-        border-radius: espaciados.$radio-s;
-        background-color: comun.$fondo-suave;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+    gap: espaciados.$espacio-xs;
     }
 
     &__perfil {
@@ -69,6 +65,7 @@
         align-items: center;
         justify-content: center;
         gap: espaciados.$espacio-xs;
+        text-align: center;
         padding: espaciados.$espacio-xs;
         border-radius: espaciados.$radio-s;
         font-size: fuentes.$tamano-pequeno;
@@ -248,7 +245,7 @@
 
     &__mini-pie {
         font-size: fuentes.$tamano-mini;
-        color: rgba(colores.$color-secundario, 0.7);
+        color: rgba(colores.$color-secundario, 0.85);
     }
 
     // Barra de progreso (elemento <progress>)
