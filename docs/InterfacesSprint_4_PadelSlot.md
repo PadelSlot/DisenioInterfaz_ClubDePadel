@@ -667,11 +667,3 @@ Repetir las pruebas de la auditoría inicial sobre las mismas 5 vistas, con las 
 | 2.1.1 Teclado | A | Las 9 tablas con scroll se pueden recorrer con el teclado |
 | 2.4.4 Propósito de los enlaces | A | `aria-label` en los enlaces genéricos o repetidos |
 | Buena práctica WAI-ARIA | — | Nombre accesible en el menú lateral del panel |
-
----
-
-## 10. Registro de Bloqueos e Impedimentos del Sprint
-
-| Fecha | Bloqueo o Impedimento Detectado | Impacto en el Sprint | Solución Técnica Acordada | Estado |
-| :--- | :--- | :--- | :--- | :---: |
-| **XX/12** | *Pendiente de completar* | — | — | — |
