@@ -1,12 +1,12 @@
 **Coevaluación**
 
-Javier Oliveros Lepe: XX%
+Javier Oliveros Lepe: 85%
 
-Alberto Rueda Romero: XX%
+Alberto Rueda Romero: 75%
 
-Pablo Márquez López: XX%
+Pablo Márquez López: 100%
 
-Ismael Frías Fernández: XX%
+Ismael Frías Fernández: 90%
 
 # Memoria Técnica - Sprint 4: Accesibilidad, SEO y Rendimiento (`PadelSlot`)
 
